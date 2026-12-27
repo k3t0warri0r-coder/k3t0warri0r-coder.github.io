@@ -208,6 +208,10 @@
   --c101mfront: url(https://k3t0warri0r-coder.github.io/assets/101m.png);
   --c102front: url(https://k3t0warri0r-coder.github.io/assets/102.png);
   --c102mfront: url(https://k3t0warri0r-coder.github.io/assets/102m.png);
+  --c103front: url(https://k3t0warri0r-coder.github.io/assets/103.png);
+  --c103mfront: url(https://k3t0warri0r-coder.github.io/assets/103m.png);
+  --c104front: url(https://k3t0warri0r-coder.github.io/assets/104.png);
+  --c104mfront: url(https://k3t0warri0r-coder.github.io/assets/104m.png);
 }
 
 .card {
@@ -1852,6 +1856,36 @@
   --color1: var(--carte1);
   --color1: var(--carte2);
   --front: var(--c102front);
+}
+.card.c103 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --front: var(--c103front);
+}
+.card.c103m {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --front: var(--c103mfront);
+}
+.card2.c103 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --front: var(--c103front);
+}
+.card.c104 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --front: var(--c104front);
+}
+.card.c104m {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --front: var(--c104mfront);
+}
+.card2.c104 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --front: var(--c104front);
 }
 
 
